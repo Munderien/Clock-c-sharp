@@ -1,0 +1,11 @@
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.csproj.AssemblyReference.cache
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.Form1.resources
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.Properties.Resources.resources
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.csproj.GenerateResource.cache
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.csproj.CoreCompileInputs.cache
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\bin\Debug\Forms_Clock3.exe.config
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\bin\Debug\Forms_Clock3.exe
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\bin\Debug\Forms_Clock3.pdb
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.exe
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.pdb
+C:\Users\marij\source\repos\Forms_Clock3\Forms_Clock3\obj\Debug\Forms_Clock3.exe.config
